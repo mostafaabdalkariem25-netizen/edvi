@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="معرض أعمالنا السابقة، مع صور وفيديوهات مصنفة.">
+  <title>معرض الأعمال - شركتك</title>
+  <link rel="canonical" href="https://www.yourdomain.com/portfolio">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Kufi+Arabic:wght@400;700&display=swap" rel="stylesheet">
+  <link href="css/style.css" rel="stylesheet">
+</head>
+<body>
+  <header><!-- انسخ الهيدر --></header>
+
+  <section class="portfolio-hero bg-light py-5 text-center">
+    <div class="container">
+      <h1 class="display-4">معرض الأعمال</h1>
+      <p class="lead">شاهد أعمالنا السابقة وإنجازاتنا.</p>
+    </div>
+  </section>
+
+  <section class="portfolio-gallery py-5">
+    <div class="container">
+      <div class="filters mb-4 text-center">
+        <button class="btn btn-outline-secondary m-1 filter-btn" data-filter="all">الكل</button>
+        <button class="btn btn-outline-secondary m-1 filter-btn" data-filter="web">تطوير ويب</button>
+        <button class="btn btn-outline-secondary m-1 filter-btn" data-filter="design">تصميم</button>
+        <button class="btn btn-outline-secondary m-1 filter-btn" data-filter="marketing">تسويق</button>
+      </div>
+      <div class="row gallery-items">
+        <div class="col-md-4 mb-4 item" data-category="web">
+          <div class="card shadow border-0">
+            <img src="images/work1.jpg" alt="عمل ويب 1" class="card-img-top" loading="lazy">
+            <div class="card-body">
+              <h5>مشروع ويب 1</h5>
+              <p>وصف مختصر: موقع تجاري كامل.</p>
+              <button class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#modal1">عرض التفاصيل</button>
+            </div>
+          </div>
+        </div>
+        <!-- أضف 8-10 عناصر أخرى مع فئات مختلفة -->
+        <div class="col-md-4 mb-4 item" data-category="design">
+          <div class="card shadow border-0">
+            <video src="videos/work-video.mp4" controls class="card-img-top" loading="lazy"></video>
+            <div class="card-body">
+              <h5>تصميم فيديو</h5>
+              <p>فيديو ترويجي احترافي.</p>
+              <button class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#modal2">عرض التفاصيل</button>
+            </div>
+          </div>
+        </div>
+        <!-- مودال للتفاصيل -->
+        <div class="modal fade" id="modal1" tabindex="-1">
+          <div class="modal-dialog modal-lg">
+            <div class="modal-content">
+              <div class="modal-header">
+                <h5 class="modal-title">تفاصيل العمل</h5>
+                <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+              </div>
+              <div class="modal-body">
+                <img src="images/work1-large.jpg" alt="" class="img-fluid">
+                <p>تفاصيل كاملة: تم تنفيذ هذا المشروع في 2024، مع تقنيات محددة.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+        <!-- أضف مودال لكل عنصر -->
+      </div>
+    </div>
+  </section>
+
+  <footer><!-- انسخ الفوتر --></footer>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="js/script.js"></script>
+</body>
+</html>

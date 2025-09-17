@@ -1,0 +1,168 @@
+/* إعدادات عامة */
+body {
+  font-family: 'Noto Kufi Arabic', sans-serif;
+  line-height: 1.6;
+  color: #333;
+  background-color: #f8f9fa;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-weight: 700;
+  color: #0056b3; /* لون أزرق احترافي */
+}
+
+a {
+  transition: color 0.3s ease;
+}
+
+a:hover {
+  color: #004085;
+}
+
+/* هيدر */
+header {
+  box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+
+.navbar-nav .nav-link {
+  font-size: 1.1rem;
+  margin-left: 1rem;
+}
+
+.navbar-toggler {
+  border-color: rgba(255,255,255,0.5);
+}
+
+/* بانر */
+.banner {
+  background-color: #e9ecef;
+}
+
+.banner h2 {
+  color: #343a40;
+}
+
+.banner .btn {
+  padding: 0.75rem 1.5rem;
+  font-size: 1.25rem;
+}
+
+/* كاردات */
+.card {
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  border-radius: 0.5rem;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 4px 8px rgba(0,0,0,0.15);
+}
+
+.card-img-top {
+  height: 200px;
+  object-fit: cover;
+}
+
+/* شهادات */
+.blockquote {
+  font-style: italic;
+  border-right: 5px solid #007bff; /* rtl: border-right */
+  padding-right: 1rem;
+}
+
+/* فوتر */
+footer {
+  border-top: 1px solid #dee2e6;
+}
+
+footer h5 {
+  color: #fff;
+}
+
+footer a {
+  color: #ccc;
+}
+
+footer a:hover {
+  color: #fff;
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+  .banner h2 {
+    font-size: 2rem;
+  }
+  
+  .card-img-top {
+    height: auto;
+  }
+  
+  .navbar-nav {
+    text-align: center;
+  }
+}
+
+/* تحسينات SEO وأداء */
+img[alt] {
+  /* للوصولية */
+}
+
+.lazy-load {
+  opacity: 0;
+  transition: opacity 0.5s ease;
+}
+
+.lazy-load.loaded {
+  opacity: 1;
+}
+
+/* فلاتر المعرض */
+.filter-btn {
+  transition: background-color 0.3s;
+}
+
+.filter-btn.active {
+  background-color: #007bff;
+  color: white;
+}
+
+/* نماذج */
+.form-control {
+  border-radius: 0.375rem;
+  box-shadow: inset 0 1px 2px rgba(0,0,0,0.075);
+}
+
+.form-control:focus {
+  border-color: #80bdff;
+  box-shadow: 0 0 0 0.2rem rgba(0,123,255,0.25);
+}
+
+.btn-primary {
+  background-color: #007bff;
+  border-color: #007bff;
+}
+
+.btn-primary:hover {
+  background-color: #0069d9;
+  border-color: #0062cc;
+}
+
+/* دعم تعدد اللغات (اختياري) */
+body.en {
+  direction: ltr;
+  font-family: 'Arial', sans-serif;
+}
+
+body.en .blockquote {
+  border-left: 5px solid #007bff;
+  border-right: none;
+  padding-left: 1rem;
+  padding-right: 0;
+}
+
+/* تحسين السرعة: تقليل وقت التحميل */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}

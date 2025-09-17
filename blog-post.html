@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="تفاصيل المقال الكامل مع تعليقات.">
+  <title>عنوان المقال - شركتك</title>
+  <link rel="canonical" href="https://www.yourdomain.com/blog-post?id=1">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Kufi+Arabic:wght@400;700&display=swap" rel="stylesheet">
+  <link href="css/style.css" rel="stylesheet">
+</head>
+<body>
+  <header><!-- انسخ الهيدر --></header>
+
+  <section class="blog-post py-5">
+    <div class="container">
+      <div class="row">
+        <div class="col-md-8">
+          <h1>أحدث اتجاهات التطوير الويب في 2025</h1>
+          <p class="text-muted">تاريخ النشر: 2025-09-17 | تصنيف: تقنية | علامات: ويب, AI</p>
+          <img src="images/blog-detail.jpg" alt="صورة المقال" class="img-fluid rounded shadow mb-4" loading="lazy">
+          <p>محتوى كامل: في هذا المقال، نستعرض كيف يغير الذكاء الاصطناعي عالم التطوير. على سبيل المثال، أدوات مثل Grok تساعد في توليد الكود بسرعة. <br>فقرة ثانية: تفاصيل عن Next.js وفوائده في الـ SEO. <br>فقرة ثالثة: نصائح لتحسين الأداء، مثل تقليل وقت التحميل إلى أقل من 3 ثوانٍ.</p>
+          <h2>الخاتمة</h2>
+          <p>ابق على اطلاع للمزيد من التحديثات.</p>
+        </div>
+        <div class="col-md-4">
+          <h3>مقالات ذات صلة</h3>
+          <ul class="list-group">
+            <li class="list-group-item"><a href="blog-post.html?id=2">مقال ذات صلة 1</a></li>
+            <!-- أضف المزيد -->
+          </ul>
+        </div>
+      </div>
+      <div class="mt-5">
+        <h2>التعليقات</h2>
+        <div class="comments-list">
+          <div class="comment mb-3 p-3 border rounded">
+            <strong>مستخدم 1:</strong> مقال رائع! <small>2025-09-17</small>
+          </div>
+          <!-- سحب من DB -->
+        </div>
+        <h3>أضف تعليقاً</h3>
+        <form action="comment.php" method="post">
+          <input type="hidden" name="post_id" value="1">
+          <div class="mb-3">
+            <label for="name" class="form-label">اسمك</label>
+            <input type="text" class="form-control" name="name" required>
+          </div>
+          <div class="mb-3">
+            <label for="comment" class="form-label">تعليقك</label>
+            <textarea class="form-control" name="comment" rows="3" required></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary">إرسال</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <footer><!-- انسخ الفوتر --></footer>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="js/script.js"></script>
+</body>
+</html>
